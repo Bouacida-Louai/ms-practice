@@ -1,0 +1,10 @@
+app:
+  name: Microservices Demo System
+  owner: Learning Spring Cloud
+  message: Hello from Config Server 🚀
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
