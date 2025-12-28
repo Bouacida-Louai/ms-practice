@@ -52,6 +52,8 @@
     <modules>
         <module>config-service</module>
         <module>gateway-service</module>
+        <module>customer-service</module>
+        <module>order-service</module>
     </modules>
 
 </project>

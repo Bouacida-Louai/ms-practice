@@ -3,6 +3,12 @@ app:
   owner: Learning Spring Cloud
   message: Hello from Config Server 🚀
 
+spring:
+  cloud:
+    consul:
+      discovery:
+        prefer-ip-address: true
+
 management:
   endpoints:
     web:
